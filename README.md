@@ -1,1 +1,2 @@
-Cria calculadora de médias
+Este é meu primeiro arquivo no GitHub.
+Estou estudando desenvolvimento de software.
